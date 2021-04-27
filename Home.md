@@ -1,1 +1,2 @@
-Welcome to the FlashForge_Marlin wiki!
+* [[Installing Marlin ( Windows )|Windows-instalation-guide]]
+* [[Installing Marlin ( Linux )|Linux-instalation-guide]]
