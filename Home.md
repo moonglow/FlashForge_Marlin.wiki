@@ -3,3 +3,4 @@
 * [[Avoiding to use FlashForge original firmware G Codes|[ATTENTION]-Avoiding-to-use-FlashForge-original-firmware-G-Codes]]
 * [[FlashForge Dreamer NX Start/End G-Codes examples|FlashForge-Dreamer-NX-Start-End-G-Codes-examples]]
 * [[Stepper motor driver current tune guide|Tune-stepper-motor-current]]
+* [[Marlin user interface difference|Color-UI-and-Classic-UI]]
