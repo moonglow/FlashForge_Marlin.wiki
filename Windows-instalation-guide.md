@@ -6,7 +6,7 @@
 2. FlashPrint installer will also install device drivers needed by my tool, but you can do it manually, default driver location is here:
 `X:\Program Files\FlashForge\FlashPrint\driver\`
 3. Download and unpack [ff_flasher.zip](https://github.com/moonglow/FlashForge_Marlin/files/6280907/ff_flasher.zip)
-4. Put your firmware **to the same folder** with ff_flasher
+4. Put your firmware **to the same folder** with ff_flasher and try to avoid non english letters in file paths
 5. Choose your firmware with `OPEN` button
 6. Push `START` button ( printer waiting time 30 second )
 7. Turn on your printer
