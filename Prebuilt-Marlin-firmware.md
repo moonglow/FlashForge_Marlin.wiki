@@ -1,8 +1,8 @@
-Marlin introduce new 2.0.8.2 version with lots of improvements and other, read more here: [Marlin 2.0.8.2](https://github.com/MarlinFirmware/Marlin/releases/tag/2.0.8.2)
+Marlin introduce new 2.0.8.2 version with lots of improvements
 
-- [classic_ui_05312021.zip](https://github.com/moonglow/FlashForge_Marlin/files/6568633/classic_ui_05312021.zip) archive for old school guys - binaries with Marlin classic multi-language ui ( Russian/English/Finnish ) ( **2.0.8.2** )
-- [color_ui_05312021.zip](https://github.com/moonglow/FlashForge_Marlin/files/6568635/color_ui_05312021.zip) archive - binaries with Marlin modern multi-language ui ( English/Russian ) ( **2.0.8.2** )
-- [mks_ui_05312021.zip](https://github.com/moonglow/FlashForge_Marlin/files/6568643/mks_ui_05312021.zip) archive - binaries with multi-language ui from Makerbase ( **2.0.8.2** )
+- classic_ui archive for old school guys - binaries with Marlin classic multi-language ui ( Russian/English/Finnish ) ( **2.0.8.2** )
+- color_ui archive - binaries with Marlin modern multi-language ui ( English/Russian ) ( **2.0.8.2** )
+- mks_ui archive - binaries with multi-language ui from Makerbase ( **2.0.8.2** )
 
 | Classic UI | Color UI | MKS UI |
 |----------|----------|----------|
