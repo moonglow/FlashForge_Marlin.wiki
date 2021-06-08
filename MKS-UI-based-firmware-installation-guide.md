@@ -15,4 +15,4 @@
 |----------|
 |![mks_ui](https://user-images.githubusercontent.com/1655387/120157267-83602380-c1fb-11eb-9f93-14aecdee5a28.jpg)|
 
-Small video shows MKS UI in action: [YouTube](https://www.youtube.com/watch?v=NVadaPB5D4Q)
+Small video shows MKS UI in action: [YouTube](https://www.youtube.com/watch?v=NVadaPB5D4Q), [YouTube](https://www.youtube.com/watch?v=KVw4Sij5VpY)
