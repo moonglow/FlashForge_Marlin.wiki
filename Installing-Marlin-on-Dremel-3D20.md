@@ -27,5 +27,3 @@
 5. Turn-on printer and after **Marlin** firmware be launched you need go to `Settings->Configuration->Advanced Settings->Firmware update trigger`
 6. You must to accept `Write trigger?` request
 7. Reboot your printer and it will update firmware from SD card `sys` folder
-
-.... TODO ...
