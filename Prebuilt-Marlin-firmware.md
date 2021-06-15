@@ -1,4 +1,4 @@
-Marlin introduce new 2.0.8.2 version with lots of improvements
+Marlin introduce new 2.0.9 version with lots of improvements
 
 - classic_ui archive for old school guys - binaries with Marlin classic multi-language ui
 - color_ui archive - binaries with Marlin modern multi-language ui ( English/Russian )
