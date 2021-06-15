@@ -18,6 +18,14 @@
 6. Push `Start Firmware Update` button and wait while it finished
 7. Reboot your printer and you will see that printer will update the firmware ( progress bar will shows at screen bottom ) and next you will see Marlin firmware runed !
 
+**Update Marlin firmware or revert to stock firmware**
 
+1. Turn-off your printer
+2. You need open your printers bottom metal shield to get access to printer motherboard and remove internal micro SD card
+3. Copy new Marlin firmware or original Dremel firmware with `dremel.bin` name to SD card `sys` folder
+4. Insert back microSD card to motherboard socket ( be carefully )
+5. Turn-on printer and after **Marlin** firmware be launched you need go to `Settings->Configuration->Advanced Settings->Firmware update trigger`
+6. You must to accept `Write trigger?` request
+7. Reboot your printer and it will update firmware from SD card `sys` folder
 
 .... TODO ...
