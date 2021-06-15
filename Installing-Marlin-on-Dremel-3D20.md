@@ -10,7 +10,14 @@
 
 **Initial install from stock firmware:**
 
-1. Install `Dremel 3D20 firmware updater`
+1. Connect your printer to PC with USB cable
+2. Unpack `Dremel 3D20 firmware updater`
+3. Go to firmware folder ( in my case: `Dremel3D20_Firmware_Update_Package_20180611\firmware` )
+4. Backup original firmware ( in my case: `dremel_1.5.20180611.bin` ), copy our **Marlin** firmware to that folder ( you no need rename it because updater will use any *.bin files from that folder )
+5. Run updater tool ( `dremel_firmware.exe` ) you will see first button green ( Printer Detected ) this means, that software detect our printer and you can continue
+6. Push `Start Firmware Update` button and wait while it finished
+7. Reboot your printer and you will see that printer will update the firmware ( progress bar will shows at screen bottom ) and next you will see Marlin firmware runed !
+
 
 
 .... TODO ...
