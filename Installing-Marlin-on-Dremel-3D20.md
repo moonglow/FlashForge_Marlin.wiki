@@ -11,7 +11,7 @@
 
 **Notes:**
 
-**Dremel 3D20** unlike of FlashForge has an older bootloader what does not allow user update firmware from bootloader mode ( i check it with `Bootloader V1.0` version ). That mean what we will do first update from Dremel firmware update tool ( it will update firmware from application mode ) and if we need to revert back to stock firmware or update marlin we will use printer internal SD card, yep whats not so comfortably, but it better than nothing. Dremel 3D20 is mostly like FlashForge Dreamer NX but without heated bed and chamber fans and chamber temperature sensor.
+**Dremel 3D20** unlike of FlashForge has an older bootloader what does not allow user update firmware from bootloader mode ( i check it with `Bootloader V1.0` version ). That mean what we will do first update from Dremel firmware update tool ( it will update firmware from application mode ) and if we need to revert back to stock firmware or update Marlin we will use printer internal SD card, yep whats not so comfortably, but it better than nothing. Dremel 3D20 is mostly like FlashForge Dreamer NX but without heated bed and chamber fans and chamber temperature sensor.
 
 **Initial install from stock firmware:**
 
