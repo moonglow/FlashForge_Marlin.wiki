@@ -1,6 +1,6 @@
 * [[Avoiding to use FlashForge original firmware G Codes|[ATTENTION]-Avoiding-to-use-FlashForge-original-firmware-G-Codes]]
 * [[Stepper motor driver current tune guide|Tune-stepper-motor-current]]
-* [[Marlin 2.0.8.2 builds for FlashForge Dreamer NX/Dreamer/Inventor|Prebuilt-Marlin-firmware]]
+* [[Marlin 2.0.9 builds for FlashForge Dreamer NX/Dreamer/Inventor|Prebuilt-Marlin-firmware]]
 * [[MKS UI installation guide|MKS-UI-based-firmware-installation-guide]]
 * [[Installing Marlin ( Windows )|Windows-instalation-guide]]
 * [[Installing Marlin ( Linux )|Linux-instalation-guide]]
