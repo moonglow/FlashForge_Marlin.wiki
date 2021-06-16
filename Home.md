@@ -4,5 +4,6 @@
 * [[MKS UI installation guide|MKS-UI-based-firmware-installation-guide]]
 * [[Installing Marlin ( Windows )|Windows-instalation-guide]]
 * [[Installing Marlin ( Linux )|Linux-instalation-guide]]
+* [[Installing Marlin on Dremel 3D20|Installing-Marlin-on-Dremel-3D20]]
 * [[FlashForge Dreamer NX Start/End G-Codes examples|FlashForge-Dreamer-NX-Start-End-G-Codes-examples]]
 * [[Marlin user interface difference|Color-UI,-Classic-UI-and-MKS-UI]]
