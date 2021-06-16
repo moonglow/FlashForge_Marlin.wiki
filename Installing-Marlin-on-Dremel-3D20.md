@@ -28,6 +28,10 @@ The **Dremel 3D20** unlike the FlashForge has an older bootloader what does not 
 8. Reboot your printer and you will see that printer will update the firmware ( progress bar will shows at screen bottom ).
 9. Once the progress bar completes, the Dremel will reboot and after showing the Dremel logo you will see **Marlin** firmware running !
 
+| Dremel 3D20 Marlin firmware |
+|---|
+|![dremel_marlin](https://user-images.githubusercontent.com/1655387/122203059-558b0800-cea6-11eb-9321-593909dd74b0.png)|
+
 **How to Update Marlin firmware or revert to stock firmware**
 
 1. Turn OFF your printer
