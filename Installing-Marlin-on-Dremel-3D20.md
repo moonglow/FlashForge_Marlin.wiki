@@ -1,5 +1,3 @@
-# PLEASE NOTE THAT FIRMWARE WILL BE AVAILABLE SOON
-
 **Contributors:**
 
 [Tim Schoenmackers](https://github.com/timmehtimmeh)
