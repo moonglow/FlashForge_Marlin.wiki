@@ -30,7 +30,7 @@ The **Dremel 3D20** unlike the FlashForge has an older bootloader what does not 
 |---|
 |![dremel_marlin](https://user-images.githubusercontent.com/1655387/122203059-558b0800-cea6-11eb-9321-593909dd74b0.png)|
 
-**How to Update Marlin firmware or revert to stock firmware**
+**How to Update Marlin firmware or revert to stock firmware:**
 
 1. Turn OFF your printer
 2. Flip the printer upside-down and unscrew the six 2.5mm hex screws from the printer's bottom metal shield. **Note** that the bottom shield is held onto the printer via a metal grounding strap, so exercise caution when lifting it to not damage your printer.
@@ -40,3 +40,6 @@ The **Dremel 3D20** unlike the FlashForge has an older bootloader what does not 
 6. Turn ON the printer and wait until the **Marlin** firmware finishes booting.  Then navigate to `Settings->Configuration->Advanced Settings->Firmware update trigger`
 7. Accept the `Write trigger?` request when prompted.
 8. Reboot your printer by turning it OFF then ON and it will update the firmware from SD card `sys` folder
+
+**Notes:**
+* [[Avoid using FlashForge original firmware G-Codes|[ATTENTION]-Avoid-using-FlashForge-original-firmware-G-Codes]]
