@@ -6,10 +6,10 @@ Start/End G-codes it is a part of mostly all slicer configuration.
 Start:
 ```
 G90 ; use absolute coordinates
-M140 S[material_bed_temperature_layer_0] ; set bed temp
-M190 S[material_bed_temperature_layer_0] ; wait for bed temp
-M104 S[material_print_temperature_layer_0] ; set extruder temp
-M109 S[material_print_temperature_layer_0] ; wait for extruder temp
+M140 S{material_bed_temperature_layer_0} ; set bed temp
+M190 S{material_bed_temperature_layer_0} ; wait for bed temp
+M104 S{material_print_temperature_layer_0} ; set extruder temp
+M109 S{material_print_temperature_layer_0} ; wait for extruder temp
 G28 ; home all
 G92 E0 ;reset extruder position
 ; useful if you has border clamps
