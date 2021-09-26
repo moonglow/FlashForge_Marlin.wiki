@@ -9,7 +9,7 @@
 | 3 - GND | 02 - GND |
 | 2 - CLK | 04 - WIFI_SPI2_CLK |
 | 1 - DI | 03 - WIFI_SPI2_MOSI |
-- After MKS UI firmware was flashed you need to unpack and copy assets folder to your SD CARD root, [assets.zip](https://github.com/moonglow/FlashForge_Marlin/files/6617301/assets.zip), printer will read and install all needed graphics from this folder at firmware boot.
+- After MKS UI firmware was flashed you need to unpack and copy assets folder to your SD CARD root, printer will read and install all needed graphics from this folder at firmware boot.
 ***
 | MKS UI model preview |
 |----------|
