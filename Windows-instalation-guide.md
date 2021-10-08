@@ -5,7 +5,7 @@
 1. Make sure what you have FlashPrint installed and it works with your printer ( FlashPrint **must not be runned during update process** )
 2. FlashPrint installer will also install device drivers needed by my tool, but you can do it manually, default driver location is here:
 `X:\Program Files\FlashForge\FlashPrint\driver\`
-3. Download and unpack [ff_flasher_2021_09_24.zip](https://github.com/moonglow/FlashForge_Marlin/files/7227700/ff_flasher_2021_09_24.zip)
+3. Download and unpack [ff_fwriter_08_10_2021.zip](https://github.com/moonglow/FlashForge_Marlin/files/7309363/ff_fwriter_08_10_2021.zip)
 4. Put your firmware **to the same folder** with ff_flasher and try to avoid non english letters in file paths
 5. Choose your firmware with `OPEN` button
 6. Push `START` button ( printer waiting time 30 second )
